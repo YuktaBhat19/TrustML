@@ -1,0 +1,1 @@
+{"feature_names": ["Pclass", "Name", "Sex", "Age", "Siblings/Spouses Aboard", "Fare"], "target": "Survived"}

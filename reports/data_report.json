@@ -1,0 +1,68 @@
+{
+    "total_rows": 887,
+    "total_columns": 8,
+    "missing_values": {
+        "Survived": 0,
+        "Pclass": 0,
+        "Name": 0,
+        "Sex": 0,
+        "Age": 0,
+        "Siblings/Spouses Aboard": 0,
+        "Parents/Children Aboard": 0,
+        "Fare": 0
+    },
+    "class_distribution": {
+        "0": 544,
+        "1": 343
+    },
+    "correlation_matrix": {
+        "Survived": {
+            "Survived": 1.0,
+            "Pclass": -0.33,
+            "Age": -0.06,
+            "Siblings/Spouses Aboard": -0.04,
+            "Parents/Children Aboard": 0.08,
+            "Fare": 0.25
+        },
+        "Pclass": {
+            "Survived": -0.33,
+            "Pclass": 1.0,
+            "Age": -0.39,
+            "Siblings/Spouses Aboard": 0.09,
+            "Parents/Children Aboard": 0.02,
+            "Fare": -0.55
+        },
+        "Age": {
+            "Survived": -0.06,
+            "Pclass": -0.39,
+            "Age": 1.0,
+            "Siblings/Spouses Aboard": -0.3,
+            "Parents/Children Aboard": -0.19,
+            "Fare": 0.11
+        },
+        "Siblings/Spouses Aboard": {
+            "Survived": -0.04,
+            "Pclass": 0.09,
+            "Age": -0.3,
+            "Siblings/Spouses Aboard": 1.0,
+            "Parents/Children Aboard": 0.41,
+            "Fare": 0.16
+        },
+        "Parents/Children Aboard": {
+            "Survived": 0.08,
+            "Pclass": 0.02,
+            "Age": -0.19,
+            "Siblings/Spouses Aboard": 0.41,
+            "Parents/Children Aboard": 1.0,
+            "Fare": 0.22
+        },
+        "Fare": {
+            "Survived": 0.25,
+            "Pclass": -0.55,
+            "Age": 0.11,
+            "Siblings/Spouses Aboard": 0.16,
+            "Parents/Children Aboard": 0.22,
+            "Fare": 1.0
+        }
+    }
+}
